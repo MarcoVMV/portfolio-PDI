@@ -1,0 +1,175 @@
+:root{
+  --primary:#004aad;
+  --accent:#ff6600;
+  --bg:#f4f4f4;
+  --card:#ffffff;
+  --muted:#666;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+header{
+  background:var(--primary);
+  color:#fff;
+  padding:1rem 1.25rem;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+header h1{margin:0;font-size:1.25rem}
+nav ul{list-style:none;margin:8px 0 0;padding:0}
+nav li{display:inline;margin:0 12px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:0.95rem}
+
+main{max-width:1100px;margin:24px auto;padding:0 16px}
+
+section{
+  background:var(--card);
+  border-radius:10px;
+  padding:28px;
+  margin-bottom:20px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.04);
+}
+
+/* Estudos */
+#estudos-container details{
+  margin:10px 0;
+  border:1px solid #e6e6e6;
+  border-radius:8px;
+  padding:10px;
+  background:#fafafa;
+}
+#estudos-container summary{
+  font-weight:700;color:var(--primary);cursor:pointer;
+}
+#estudos-container ul{margin:8px 0 0 18px;padding:0;color:var(--muted)}
+
+/* Entregas - detalhes aninhados */
+#entregas-container details{
+  margin:12px 0;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #e6e6e6;
+  background:#fff;
+}
+#entregas-container summary{
+  font-weight:700;color:var(--primary);cursor:pointer;
+}
+#entregas-container details details{margin:8px 0 0 12px;padding:10px;background:#fbfbfb}
+
+/* Project cards */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: left;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+
+.project-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  background:#eee;
+}
+
+.project-card h4 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--primary);
+}
+
+.project-card .project-desc {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 8px;
+  flex:1;
+}
+
+.tag-list {
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: #eee;
+  color: #333;
+  font-size: 0.75rem;
+  padding: 3px 6px;
+  border-radius: 4px;
+  margin-right: 4px;
+}
+
+.project-link {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+  margin-top:8px;
+}
+.project-link:hover {
+  text-decoration: underline;
+}
+
+/* Certificações grid */
+#cert-container{
+  margin-top:12px;
+}
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.cert-card{
+  background:#fff;border-radius:8px;padding:12px;text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.04);display:flex;flex-direction:column;align-items:center;
+}
+.cert-card img{
+  width:80px;height:80px;object-fit:contain;margin-bottom:10px;
+  filter:grayscale(0.05);
+}
+.cert-card p{margin:0;font-size:0.9rem;font-weight:600;color:#222}
+
+/* Responsividade */
+@media (max-width:1000px){
+  .cert-grid{grid-template-columns:repeat(3,1fr)}
+  nav li{margin:0 8px}
+}
+@media (max-width:700px){
+  .cert-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:18px}
+}
+@media (max-width:420px){
+  .cert-grid{grid-template-columns:repeat(1,1fr)}
+  header h1{font-size:1rem}
+}
+
+/* Pequena transição para detalhes abertos */
+details[open]{
+  transition:all 180ms ease-in-out;
+}
+details summary{outline:none}

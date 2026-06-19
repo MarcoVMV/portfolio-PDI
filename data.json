@@ -1,0 +1,96 @@
+{
+  "releases": [
+    {
+      "name": "Release 1.0",
+      "sprints": [
+        {
+          "name": "Sprint 1",
+          "projects": [
+            {
+              "title": "Projeto 1 - Integração com API de crédito",
+              "description": "Integração com serviço externo de score de crédito; tratamento de erros e retries; testes de contrato.",
+              "link": "https://github.com/exemplo/projeto1",
+              "image": "1.webp",
+              "tags": ["Java", "API", "Financeiro"]
+            },
+            {
+              "title": "Projeto 2 - Ajuste de fluxo de formalização",
+              "description": "Refatoração do fluxo de formalização para suportar novas regras de validação e documentos.",
+              "link": "https://github.com/exemplo/projeto2",
+              "image": "1.webp",
+              "tags": ["Python", "Workflow", "Validação"]
+            }
+          ]
+        },
+        {
+          "name": "Sprint 2",
+          "projects": [
+            {
+              "title": "Projeto 3 - Dashboard de performance",
+              "description": "Painel com métricas de throughput, latência e erros por serviço.",
+              "link": "https://github.com/exemplo/projeto3",
+              "image": "1.webp",
+              "tags": ["React", "Observability", "Grafana"]
+            },
+            {
+              "title": "Projeto 4 - Automação de testes",
+              "description": "Pipeline de testes automatizados com integração contínua e testes end-to-end.",
+              "link": "https://github.com/exemplo/projeto4",
+              "image": "1.webp",
+              "tags": ["CI/CD", "Selenium", "Testes"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Release 2.0",
+      "sprints": [
+        {
+          "name": "Sprint 1",
+          "projects": [
+            {
+              "title": "Projeto 5 - Migração para ECS Fargate",
+              "description": "Migração de serviços para Fargate, ajustes de infraestrutura e monitoramento.",
+              "link": "https://github.com/exemplo/projeto5",
+              "image": "https://via.placeholder.com/400x240?text=Projeto+5",
+              "tags": ["AWS", "ECS", "Infra"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    { "name": "AWS Certified Solutions Architect", "image": "1.webp" },
+    { "name": "Google Cloud Professional Architect", "image": "1.webp" },
+    { "name": "Microsoft Azure Security Engineer", "image": "1.webp" },
+    { "name": "DevOps Engineer Expert", "image": "1.webp" },
+    { "name": "Java Programming Certificate", "image": "1.webp" },
+    { "name": "Python Developer Certificate", "image": "1.webp" },
+    { "name": "Go Language Fundamentals", "image": "1.webp" },
+    { "name": "Docker Container Specialist", "image": "1.webp" }
+  ],
+  "studies": [
+    {
+      "topic": "Infraestrutura",
+      "subtopics": ["Servidores", "Virtualização", "Storage"]
+    },
+    {
+      "topic": "Redes",
+      "subtopics": ["TCP/IP", "Segurança", "Switching", "Routing"]
+    },
+    {
+      "topic": "Desenvolvimento",
+      "subtopics": ["Java", "Python", "Go", "Conteinerização"]
+    },
+    {
+      "topic": "Cloud",
+      "subtopics": ["AWS", "Azure", "Google Cloud"]
+    },
+    {
+      "topic": "Giro",
+      "subtopics": ["Metodologias Ágeis", "DevOps", "CI/CD"]
+    }
+  ]
+}
