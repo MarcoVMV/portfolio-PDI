@@ -7,18 +7,28 @@
           "name": "Sprint 1",
           "projects": [
             {
-              "title": "Projeto 1 - Integração com API de crédito",
-              "description": "Integração com serviço externo de score de crédito; tratamento de erros e retries; testes de contrato.",
-              "link": "https://github.com/exemplo/projeto1",
-              "image": "1.webp",
-              "tags": ["Java", "API", "Financeiro"]
+              "title": "Projeto 1 - [CRUD] Agenda salão de beleza",
+              "description": "Aprendendo sobre CRUD com projeto [Javanauta]. Realiza a rotina de agendamentos de um salão de belezas",
+			  "difficulty": 3,
+              "link": "https://github.com/MarcoVMV/agendador-horarios",
+              "image": "projeto-agendamento_salao.CRUD.png",
+              "tags": ["Java", "CRUD", "Salão de beleza"]
             },
             {
-              "title": "Projeto 2 - Ajuste de fluxo de formalização",
-              "description": "Refatoração do fluxo de formalização para suportar novas regras de validação e documentos.",
-              "link": "https://github.com/exemplo/projeto2",
-              "image": "1.webp",
-              "tags": ["Python", "Workflow", "Validação"]
+              "title": "Projeto 2 - Cadastro de contas a pagar",
+              "description": "Sistema com CRUD de cadastro de contas para gestão financeira. Conta também com integração via API com app 'dias'",
+              "difficulty": 5,
+			  "link": "https://github.com/MarcoVMV/contas",
+              "image": "projeto-contas.png",
+              "tags": ["Java", "CRUD", "Arquitetura Hexagonal", "Financeiro"]
+            },
+            {
+              "title": "Projeto 3 - Cadastro de contas a pagar",
+              "description": "[Integra Cadastro de contas a pagar] API de consulta para dias úteis",
+              "difficulty": 1,
+			  "link": "https://github.com/MarcoVMV/dias",
+              "image": "projeto-dias.png",
+              "tags": ["Java", "API", "Cronologia"]
             }
           ]
         },
@@ -28,6 +38,7 @@
             {
               "title": "Projeto 3 - Dashboard de performance",
               "description": "Painel com métricas de throughput, latência e erros por serviço.",
+			  "difficulty": 3,
               "link": "https://github.com/exemplo/projeto3",
               "image": "1.webp",
               "tags": ["React", "Observability", "Grafana"]
@@ -35,6 +46,7 @@
             {
               "title": "Projeto 4 - Automação de testes",
               "description": "Pipeline de testes automatizados com integração contínua e testes end-to-end.",
+			  "difficulty": 3,
               "link": "https://github.com/exemplo/projeto4",
               "image": "1.webp",
               "tags": ["CI/CD", "Selenium", "Testes"]
@@ -52,6 +64,7 @@
             {
               "title": "Projeto 5 - Migração para ECS Fargate",
               "description": "Migração de serviços para Fargate, ajustes de infraestrutura e monitoramento.",
+			  "difficulty": 3,
               "link": "https://github.com/exemplo/projeto5",
               "image": "https://via.placeholder.com/400x240?text=Projeto+5",
               "tags": ["AWS", "ECS", "Infra"]
@@ -62,14 +75,14 @@
     }
   ],
   "certifications": [
-    { "name": "AWS Certified Solutions Architect", "image": "1.webp" },
-    { "name": "Google Cloud Professional Architect", "image": "1.webp" },
-    { "name": "Microsoft Azure Security Engineer", "image": "1.webp" },
-    { "name": "DevOps Engineer Expert", "image": "1.webp" },
-    { "name": "Java Programming Certificate", "image": "1.webp" },
-    { "name": "Python Developer Certificate", "image": "1.webp" },
-    { "name": "Go Language Fundamentals", "image": "1.webp" },
-    { "name": "Docker Container Specialist", "image": "1.webp" }
+    { "name": "AWS Certified Solutions Architect", "image": "certificado-CloudPratictioner.png", "progress": 30 },
+    { "name": "AWS Certified AI Practitioner (AIF-C01)", "image": "certificado-AIPratictioner.png", "progress": 0 },
+    { "name": "D&A - Data Engineering (Pratictioner)", "image": "1.webp", "progress": 100 },
+    { "name": "API Owner - Associate", "image": "1.webp", "progress": 100 },
+    { "name": "API Owner - Professional", "image": "1.webp", "progress": 100 },
+    { "name": "API Owner - Pratictioner", "image": "1.webp", "progress": 100 },
+    { "name": "Caos Engineering - Professional", "image": "1.webp", "progress": 100 },
+    { "name": "Caos Engineering - Pratictioner", "image": "1.webp", "progress": 100 }
   ],
   "studies": [
     {

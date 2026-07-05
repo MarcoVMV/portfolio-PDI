@@ -73,6 +73,15 @@ function buildEntregas(releases){
           });
           card.appendChild(tagList);
         }
+		
+		if (p.difficulty) {
+		  const difficultyContainer = el('div', 'difficulty');
+		  for (let i = 1; i <= 5; i++) {
+			const star = el('span', 'star', i <= p.difficulty ? '★' : '☆');
+			difficultyContainer.appendChild(star);
+		  }
+		  card.appendChild(difficultyContainer);
+		}
 
         if(p.link){
           const link = el('a', 'project-link', 'Ver mais');
@@ -111,6 +120,13 @@ function buildCerts(certs){
     card.appendChild(img);
     card.appendChild(title);
     grid.appendChild(card);
+	if (typeof cert.progress !== "undefined") {
+	  const progressBar = el('div', 'progress-bar');
+	  const progressFill = el('div', 'progress-fill');
+	  progressFill.style.width = cert.progress + "%";
+	  progressBar.appendChild(progressFill);
+	  card.appendChild(progressBar);
+	}
   });
 
   container.appendChild(grid);
